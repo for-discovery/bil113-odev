@@ -1,6 +1,6 @@
 # Teknoloji Dünyası
 
-**Web Teknolojileri – Kişisel Deneyim Projesi (Seçenek A: Bireysel Web Sitesi)**
+**Web Teknolojileri – Kişisel Deneyim Ödevim (Seçenek A: Bireysel Web Sitesi)**
 
 **Öğrenci:** Samet Bahat
 
